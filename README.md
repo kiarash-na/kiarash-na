@@ -39,3 +39,14 @@
   <a href="https://www.stabily.ai/"><img src="./assets/projects/stabily.svg" width="308" alt="Stabily — AI coach for teachers." /></a>
   <a href="https://uniteducation.net/"><img src="./assets/projects/united.svg" width="308" alt="UnitEd — free global teacher training platform." /></a>
 </p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://kiara.sh/">
+  <img src="./assets/ventures.svg" width="100%" alt="git log of Kiarash's ventures from 2014 to now: digital marketing in Cyprus, Rugland, blockchain consulting, Explorer Elite, sailing and trip leading, Stabil im Kopf, AI Beavers, WOIPS.ai, UnitEd, 52Waypoint, 111.Network and 1slash." />
+</a>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<img src="./assets/map.svg" width="100%" alt="Travel map: lived in Germany (home), Iran, Cyprus, Austria and Italy; 40+ countries explored." />
+
