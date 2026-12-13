@@ -1,3 +1,17 @@
 <a href="https://kiarash.online/">
   <img src="./assets/hero.svg" width="100%" alt="Kiarash N.A. — Adventurer &amp; Entrepreneur. +20x founder building reliable AI systems for SMEs and solo founders. Lived in 6 countries, explored 40+." />
 </a>
+
+<p align="center">
+  <a href="https://kiarash.online/"><img src="./assets/links/site.svg" width="200" alt="Website: kiarash.online" /></a>
+  <a href="https://1sla.sh/"><img src="./assets/links/1slash.svg" width="200" alt="1slash: 1sla.sh" /></a>
+  <a href="https://www.linkedin.com/in/kiarash-na/"><img src="./assets/links/linkedin.svg" width="200" alt="LinkedIn: in/kiarash-na" /></a>
+  <br />
+  <a href="mailto:kiarash.na74@gmail.com"><img src="./assets/links/email.svg" width="200" alt="Email: kiarash.na74@gmail.com" /></a>
+  <a href="mailto:kiarash@agentmail.to"><img src="./assets/links/agent.svg" width="200" alt="Talk to my agent: kiarash@agentmail.to" /></a>
+  <a href="https://www.instagram.com/kiarash_n.a/"><img src="./assets/links/instagram.svg" width="200" alt="Instagram: @kiarash_n.a" /></a>
+</p>
+
+<p align="center">
+  <a href="https://kiarash.online/contact"><img src="./assets/links/status.svg" width="620" alt="Response time: usually under 24h. Status: open for projects." /></a>
+</p>
