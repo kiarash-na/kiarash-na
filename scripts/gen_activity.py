@@ -119,6 +119,7 @@ def render(d, synced):
     cur, longest = streaks(counts)
     best = max(days, key=lambda x: x["count"]) if days else {"count": 0, "date": ""}
     lv = levels(counts)
+    active = sum(1 for c in counts if c > 0)
     b = []
     b.append(f'<rect width="{W}" height="{H}" fill="{BG}"/><rect width="{W}" height="{H}" fill="url(#dots)"/>')
     # title bar
@@ -132,7 +133,7 @@ def render(d, synced):
     b.append(T("orb", 40, 166, f'{d["total"]:,}', 72, OR))
     b.append(f'<line x1="480" y1="66" x2="480" y2="196" stroke="{LINE}"/>')
     kpis = [(f"{cur}d", "CURRENT STREAK"), (f"{longest}d", "LONGEST STREAK"), (f'{best["count"]}', "BEST DAY"),
-            (f'{d["commits"]:,}', "COMMITS"), (f'{d["prs"]:,}', "PULL REQUESTS"), (f'{d["stars"]:,}', "STARS EARNED")]
+            (f'{d["commits"]:,}', "COMMITS"), (f'{d["prs"]:,}', "PULL REQUESTS"), (f'{active}', "ACTIVE DAYS")]
     for i, (v, lab) in enumerate(kpis):
         x = 520 + (i % 3) * 216
         y = 104 + (i // 3) * 68
@@ -205,7 +206,9 @@ def render(d, synced):
         b.append(f'<rect x="{x:.1f}" y="{ly + 40}" width="10" height="10" fill="{LANG_COLS[k % len(LANG_COLS)]}"/>')
         b.append(T("mono", x + 16, ly + 49.5, lab, 13, GREY))
         x += 16 + cw(lab, 13) + 28
-    foot = f'{d["repos"]} public repos · {d["followers"]} followers · {d["reviews"]} reviews · {d["issues"]} issues'
+    bits = [(d["repos"], "public repos"), (d["followers"], "followers"), (d["stars"], "stars"),
+            (d["reviews"], "reviews"), (d["issues"], "issues")]
+    foot = " · ".join(f"{n:,} {lab}" for n, lab in bits if n)
     b.append(T("mono", W - 40 - cw(foot, 12.5), ly, foot, 12.5, DIM))
 
     b.append(f'<rect width="{W}" height="{H}" fill="url(#scan)"/>')
@@ -225,7 +228,7 @@ def render(d, synced):
             f'<linearGradient id="wake" x1="0" x2="1"><stop offset="0" stop-color="{OR}" stop-opacity="0"/><stop offset="1" stop-color="{OR}" stop-opacity=".7"/></linearGradient>'
             f'<clipPath id="round"><rect width="{W}" height="{H}" rx="14"/></clipPath></defs>')
     alt = (f'{d["total"]:,} GitHub contributions in the last 12 months; current streak {cur} days, longest {longest} days; '
-           f'{d["commits"]:,} commits, {d["prs"]:,} pull requests, {d["stars"]:,} stars. Synced {synced}.')
+           f'{d["commits"]:,} commits, {d["prs"]:,} pull requests, {active} active days. Synced {synced}.')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{esc(alt)}">'
             f'<title>{esc(alt)}</title><style>{css}</style>{defs}<g clip-path="url(#round)">{"".join(b)}</g></svg>')
 

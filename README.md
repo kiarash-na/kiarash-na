@@ -50,3 +50,9 @@
 
 <img src="./assets/map.svg" width="100%" alt="Travel map: lived in Germany (home), Iran, Cyprus, Austria and Italy; 40+ countries explored." />
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://github.com/kiarash-na?tab=repositories">
+  <img src="./assets/activity.svg" width="100%" alt="Live GitHub activity: contributions, streaks, commits, pull requests and languages, refreshed daily." />
+</a>
+
