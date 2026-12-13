@@ -2,7 +2,9 @@
   <img src="./assets/hero.svg" width="100%" alt="Kiarash N.A. — Adventurer &amp; Entrepreneur. +20x founder building reliable AI systems for SMEs and solo founders. Lived in 6 countries, explored 40+." />
 </a>
 
-<img src="./assets/stats.svg" width="100%" alt="20+ ventures founded, 6 countries lived, 40+ countries explored, 5 ventures active" />
+<a href="https://kiara.sh/">
+  <img src="./assets/stats.svg" width="100%" alt="20+ ventures founded, 6 countries lived, 40+ countries explored, 5 ventures active" />
+</a>
 
 <p align="center">
   <a href="https://kiara.sh/"><img src="./assets/links/site.svg" width="200" alt="Website: kiara.sh" /></a>
@@ -16,4 +18,18 @@
 
 <p align="center">
   <a href="https://kiara.sh/contact"><img src="./assets/links/status.svg" width="620" alt="Response time: usually under 24h. Status: open for projects." /></a>
+</p>
+
+<p align="center">
+  <a href="https://kiara.sh/projects"><img src="./assets/projects/header.svg" width="620" alt="All projects" /></a>
+</p>
+
+<p align="center">
+  <a href="https://1sla.sh/"><img src="./assets/projects/1slash.svg" width="620" alt="1slash — AI helpers for small businesses that prove their work daily." /></a>
+  <br />
+  <a href="https://ai-beavers.com/"><img src="./assets/projects/ai-beavers.svg" width="308" alt="AI Beavers — global community of 10,000+ AI-native founders and builders in 13 countries." /></a>
+  <a href="https://stabilimkopf.com/"><img src="./assets/projects/stabil-im-kopf.svg" width="308" alt="Stabil im Kopf — Austrian association making psychology accessible for children and youth." /></a>
+  <br />
+  <a href="https://www.stabily.ai/"><img src="./assets/projects/stabily.svg" width="308" alt="Stabily — AI coach for teachers." /></a>
+  <a href="https://uniteducation.net/"><img src="./assets/projects/united.svg" width="308" alt="UnitEd — free global teacher training platform." /></a>
 </p>
