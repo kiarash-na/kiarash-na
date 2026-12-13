@@ -15,7 +15,7 @@
   <a href="https://1sla.sh/"><img src="./assets/links/1slash.svg" width="200" alt="1slash: 1sla.sh" /></a>
   <a href="https://www.linkedin.com/in/kiarash-na/"><img src="./assets/links/linkedin.svg" width="200" alt="LinkedIn: in/kiarash-na" /></a>
   <br />
-  <a href="mailto:kiarash.na74@gmail.com"><img src="./assets/links/email.svg" width="200" alt="Email: kiarash.na74@gmail.com" /></a>
+  <a href="https://www.youtube.com/@kiarash-na"><img src="./assets/links/youtube.svg" width="200" alt="YouTube: @kiarash-na" /></a>
   <a href="mailto:kiarash@agentmail.to"><img src="./assets/links/agent.svg" width="200" alt="Talk to my agent: kiarash@agentmail.to" /></a>
   <a href="https://www.instagram.com/kiarash_n.a/"><img src="./assets/links/instagram.svg" width="200" alt="Instagram: @kiarash_n.a" /></a>
 </p>
