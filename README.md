@@ -2,9 +2,13 @@
   <img src="./assets/hero.svg" width="100%" alt="Kiarash N.A. — Adventurer &amp; Entrepreneur. +20x founder building reliable AI systems for SMEs and solo founders. Lived in 6 countries, explored 40+." />
 </a>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 <a href="https://kiara.sh/">
   <img src="./assets/stats.svg" width="100%" alt="20+ ventures founded, 6 countries lived, 40+ countries explored, 5 ventures active" />
 </a>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
   <a href="https://kiara.sh/"><img src="./assets/links/site.svg" width="200" alt="Website: kiara.sh" /></a>
@@ -19,6 +23,8 @@
 <p align="center">
   <a href="https://kiara.sh/contact"><img src="./assets/links/status.svg" width="620" alt="Response time: usually under 24h. Status: open for projects." /></a>
 </p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
   <a href="https://kiara.sh/projects"><img src="./assets/projects/header.svg" width="620" alt="All projects" /></a>
