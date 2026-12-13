@@ -42,13 +42,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<a href="https://kiara.sh/">
-  <img src="./assets/ventures.svg" width="100%" alt="git log of Kiarash's ventures from 2014 to now: digital marketing in Cyprus, Rugland, blockchain consulting, Explorer Elite, sailing and trip leading, Stabil im Kopf, AI Beavers, WOIPS.ai, UnitEd, 52Waypoint, 111.Network and 1slash." />
-</a>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/map.svg" width="100%" alt="Travel map: lived in Germany (home), Iran, Cyprus, Austria and Italy; 40+ countries explored." />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -56,3 +50,12 @@
   <img src="./assets/activity.svg" width="100%" alt="Live GitHub activity: contributions, streaks, commits, pull requests and languages, refreshed daily." />
 </a>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<img src="./assets/map.svg" width="100%" alt="Travel map: born and raised in Iran (home), then lived in Germany, Cyprus, Austria and Italy; 40+ countries explored." />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://kiara.sh/">
+  <img src="./assets/ventures.svg" width="100%" alt="git log of Kiarash's life and ventures: born and raised in Iran, digital marketing in Cyprus, Rugland, blockchain consulting, Explorer Elite, sailing and trip leading, Stabil im Kopf, AI Beavers, WOIPS.ai, UnitEd, 52Waypoint, 111.Network and 1slash." />
+</a>
