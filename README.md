@@ -1,9 +1,11 @@
-<a href="https://kiarash.online/">
+<a href="https://kiara.sh/">
   <img src="./assets/hero.svg" width="100%" alt="Kiarash N.A. — Adventurer &amp; Entrepreneur. +20x founder building reliable AI systems for SMEs and solo founders. Lived in 6 countries, explored 40+." />
 </a>
 
+<img src="./assets/stats.svg" width="100%" alt="20+ ventures founded, 6 countries lived, 40+ countries explored, 5 ventures active" />
+
 <p align="center">
-  <a href="https://kiarash.online/"><img src="./assets/links/site.svg" width="200" alt="Website: kiarash.online" /></a>
+  <a href="https://kiara.sh/"><img src="./assets/links/site.svg" width="200" alt="Website: kiara.sh" /></a>
   <a href="https://1sla.sh/"><img src="./assets/links/1slash.svg" width="200" alt="1slash: 1sla.sh" /></a>
   <a href="https://www.linkedin.com/in/kiarash-na/"><img src="./assets/links/linkedin.svg" width="200" alt="LinkedIn: in/kiarash-na" /></a>
   <br />
@@ -13,5 +15,5 @@
 </p>
 
 <p align="center">
-  <a href="https://kiarash.online/contact"><img src="./assets/links/status.svg" width="620" alt="Response time: usually under 24h. Status: open for projects." /></a>
+  <a href="https://kiara.sh/contact"><img src="./assets/links/status.svg" width="620" alt="Response time: usually under 24h. Status: open for projects." /></a>
 </p>
