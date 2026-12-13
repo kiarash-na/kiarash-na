@@ -42,10 +42,6 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 <a href="https://github.com/kiarash-na?tab=repositories">
   <img src="./assets/activity.svg" width="100%" alt="Live GitHub activity: contributions, streaks, commits, pull requests and languages, refreshed daily." />
 </a>
