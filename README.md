@@ -33,7 +33,7 @@
 <p align="center">
   <a href="https://1sla.sh/"><img src="./assets/projects/1slash.svg" width="620" alt="1slash — AI helpers for small businesses that prove their work daily." /></a>
   <br />
-  <a href="https://ai-beavers.com/"><img src="./assets/projects/ai-beavers.svg" width="308" alt="AI Beavers — global community of 10,000+ AI-native founders and builders in 13 countries." /></a>
+  <a href="https://pinkhat.dev/"><img src="./assets/projects/pinkhat.svg" width="308" alt="PinkHat — security knowledge built for agents: an open graph of vulnerabilities, exploits and fixes." /></a>
   <a href="https://stabilimkopf.com/"><img src="./assets/projects/stabil-im-kopf.svg" width="308" alt="Stabil im Kopf — Austrian association making psychology accessible for children and youth." /></a>
   <br />
   <a href="https://www.stabily.ai/"><img src="./assets/projects/stabily.svg" width="308" alt="Stabily — AI coach for teachers." /></a>
