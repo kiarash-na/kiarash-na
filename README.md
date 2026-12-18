@@ -16,8 +16,10 @@
   <a href="https://www.linkedin.com/in/kiarash-na/"><img src="./assets/links/linkedin.svg" width="200" alt="LinkedIn: in/kiarash-na" /></a>
   <br />
   <a href="https://www.youtube.com/@kiarash-na"><img src="./assets/links/youtube.svg" width="200" alt="YouTube: @kiarash-na" /></a>
-  <a href="mailto:kiarash@agentmail.to"><img src="./assets/links/agent.svg" width="200" alt="Talk to my agent: kiarash@agentmail.to" /></a>
   <a href="https://www.instagram.com/kiarash_n.a/"><img src="./assets/links/instagram.svg" width="200" alt="Instagram: @kiarash_n.a" /></a>
+  <br />
+  <a href="mailto:email@kiara.sh"><img src="./assets/links/email.svg" width="200" alt="Email me: email@kiara.sh" /></a>
+  <a href="mailto:agent@kiara.sh"><img src="./assets/links/agent.svg" width="200" alt="Talk to my agent: agent@kiara.sh" /></a>
 </p>
 
 <p align="center">
@@ -38,6 +40,8 @@
   <br />
   <a href="https://www.stabily.ai/"><img src="./assets/projects/stabily.svg" width="308" alt="Stabily — AI coach for teachers." /></a>
   <a href="https://uniteducation.net/"><img src="./assets/projects/united.svg" width="308" alt="UnitEd — free global teacher training platform." /></a>
+  <br />
+  <a href="https://kiara.sh/projects"><img src="./assets/projects/see-all.svg" width="620" alt="See all projects at kiara.sh/projects" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
